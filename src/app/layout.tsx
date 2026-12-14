@@ -41,6 +41,13 @@ export default function RootLayout({
         />
         <Script strategy="afterInteractive" src="/assets/js/custom.new.js" />
         {/* <ScriptLoader /> */}
+        {/* Sav Talk live chat widget */}
+        <Script
+          id="savtalk-widget"
+          strategy="afterInteractive"
+          src="https://livechat.savtechglobal.com/widget.js"
+          data-widget-key="PwIE5R4oJ-cw0aOTH-rOAnetkiJF1_RCrHyMzs2OMY8"
+        />
       </body>
     </html>
   );
