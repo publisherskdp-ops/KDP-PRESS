@@ -5,6 +5,7 @@ import { CartProvider } from "@/components/CartContext";
 import { PayPalProvider } from "@/components/PayPalProvider";
 import CartDrawer from "@/components/CartDrawer";
 import ScriptLoader from "@/components/ScriptLoader";
+import SavTalkAutoOpen from "@/components/SavTalkAutoOpen";
 import { Toaster } from 'sonner';
 import Script from 'next/script';
 
@@ -42,6 +43,7 @@ export default function RootLayout({
         <Script strategy="afterInteractive" src="/assets/js/custom.new.js" />
         {/* <ScriptLoader /> */}
         {/* Sav Talk live chat widget */}
+        <SavTalkAutoOpen />
         <Script
           id="savtalk-widget"
           strategy="afterInteractive"
